@@ -1,0 +1,17 @@
+feature,area,priority,original,clone,notes
+Asistente que escucha la voz y propone una cadena,mezcla,must,yes,no,
+Cadena modular reordenable con bypass por módulo,mezcla,must,yes,no,
+Auto-Level (nivelación automática),mezcla,must,yes,no,equivale a Vocal Rider de Waves
+Matching de tono y volumen desde una acapella de referencia,mezcla,must,yes,no,
+Presets de cadena guardables,mezcla,must,yes,no,
+Unmasking contra la pista (sidechain),mezcla,should,yes,no,
+Voices: capas de dobles,coros,should,yes,no,ya cubierto en COROS
+Backer: coristas que siguen la voz,coros,should,yes,no,ya cubierto en COROS
+Intensidad global del asistente,mezcla,should,yes,no,
+Medición de loudness de la voz,mezcla,should,yes,no,
+Efectos creativos tipo VocalSynth (vocoder talkbox),creativo,could,yes,no,ver OVox de Waves
+Plugins componentes separados por módulo,plataforma,could,yes,no,
+Edición Elements simplificada,producto,could,yes,no,modo simple del plugin
+Presets de ingenieros famosos,contenido,skip,yes,skip,marca y nombres ajenos
+Modelos y marca iZotope,motor,skip,yes,skip,
+Suscripción iZotope Pro,negocio,skip,yes,skip,

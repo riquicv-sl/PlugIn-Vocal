@@ -1,0 +1,24 @@
+feature,area,priority,original,clone,notes
+Mejorar la voz (quitar ruido y eco) con un clic,enhance,must,yes,no,comparte motor con el aislador de ElevenLabs
+Sliders separados de voz y fondo,enhance,must,yes,no,
+Comparación A/B y descarga,enhance,must,yes,no,
+Transcripción en español e inglés con hablantes,estudio,must,yes,no,reutiliza la transcripción con tiempos
+Editar audio cortando texto,estudio,must,yes,no,
+Detectar y quitar muletillas,estudio,must,yes,no,
+Exportar mezcla y texto,estudio,must,yes,no,
+Mic Check con informe,diagnóstico,should,yes,no,
+Enhance en video (MP4 MOV),enhance,should,yes,no,
+Carga por lotes,enhance,should,yes,no,
+Enhance como filtro dentro del proyecto,estudio,should,yes,no,
+Renombrar hablantes,estudio,should,yes,no,
+Música de intro fondo y transición,estudio,should,yes,no,con librería propia o libre
+Eliminar música de un audio o video,limpieza,should,yes,no,reutiliza el separador de stems
+Proteger risas y sonidos no verbales,enhance,should,no,no,hueco del original según su foro
+Grabación remota con invitados y pistas por persona,grabación,could,yes,no,WebRTC; parte más difícil
+Subtítulos de video con temas,video,could,yes,no,
+Audiogramas (audio a video),video,could,yes,no,
+Modo para voz cantada sobre música,enhance,could,no,no,hueco del original; útil en producción
+Elegir formato de descarga,exportar,could,partial,no,pedido en el foro
+Modelos Enhance y Sound Lift de Adobe,motor,skip,yes,skip,se reemplazan por modelos abiertos
+Librería musical de Adobe,contenido,skip,yes,skip,contenido licenciado
+Créditos Firefly y plan Firefly Pro,negocio,skip,yes,skip,

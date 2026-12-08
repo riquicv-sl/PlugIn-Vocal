@@ -1,0 +1,28 @@
+feature,area,priority,original,clone,notes
+Mastering automático con estilo e intensidad,mastering,must,yes,no,
+Control de loudness y ancho estéreo en el mastering,mastering,must,yes,no,
+Comparación A/B mezcla y master,mastering,must,yes,no,
+Restauración: ruido y eco de sala,restauración,must,yes,no,comparte motor con Adobe Enhance y el aislador
+Restauración: quitar filtración de instrumentos en la voz,restauración,must,yes,no,clave para voces grabadas con la banda
+Afinación automática por escala (sutil o efecto),voz,must,yes,no,versión offline primero
+De-esser,voz,must,yes,no,
+Cadena vocal EQ compresión saturación con macros,voz,should,yes,no,
+Reverb vocal,voz,should,yes,no,
+Multiefectos por instrumento con presets,fx,should,yes,no,FX Voice Beats Bass Electric Acoustic
+Composer: progresiones de acordes melodía bajo arpegio en MIDI,composición,should,yes,no,
+Layers: batería y bajo que siguen una pista grabada,composición,should,yes,no,parte difícil
+Stems dentro del flujo,stems,should,yes,no,ya cubierto por el separador del clon de Controlla
+Revisiones de master guardadas,mastering,should,yes,no,
+Exportar MIDI y arrastrar al DAW,composición,should,yes,no,
+Mastering de álbum con loudness coherente entre temas,mastering,should,partial,no,
+Afinación en tiempo real con baja latencia,voz,could,yes,no,requiere plugin nativo
+Sessions: streaming de audio desde el DAW,colaboración,could,yes,no,WebRTC
+Catálogo con filtros por tipo y marca,tienda,could,yes,no,solo si algún día vendes las herramientas
+Panel de descargas y licencias,tienda,could,yes,no,
+Versión plugin VST3 AU de las herramientas,plataforma,could,yes,no,proyecto aparte con JUCE
+Mastering por referencia (subir un tema de referencia),mastering,could,partial,no,
+Plugins de terceros del marketplace,tienda,skip,yes,skip,productos de otras empresas
+Instrumentos basados en grabaciones de LANDR,instrumentos,skip,yes,skip,el valor es su librería grabada
+Librería de 3M+ samples,contenido,skip,yes,skip,contenido licenciado
+Distribución cursos y anticipos,negocio,skip,yes,skip,otro producto
+Modelos de LANDR y AudioShake,motor,skip,yes,skip,se reemplazan por modelos abiertos o DSP

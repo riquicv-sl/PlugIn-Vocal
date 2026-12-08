@@ -1,0 +1,25 @@
+feature,area,priority,original,clone,notes
+Asignar pista guía y pistas a corregir,alineación,must,yes,no,
+Igualar tiempo de dobles a la guía,alineación,must,yes,no,DTW + time-stretch
+Control de tightness,alineación,must,yes,no,
+Igualar afinación de dobles a la guía (pitch match),alineación,must,yes,no,
+Detección de notas y curva de pitch,afinación,must,yes,no,
+Editor de notas: mover y centrar notas,afinación,must,yes,no,
+Escala y tonalidad con corrección global (macro),afinación,must,yes,no,
+Comparación antes y después y render a WAV,resultados,must,yes,no,
+Sync points manuales,alineación,should,yes,no,
+Zonas protegidas,alineación,should,yes,no,
+Vista multipista con análisis visual de energía,alineación,should,yes,no,
+Herramientas draw shaper split warp,afinación,should,yes,no,
+Corrección de formantes y transposición,afinación,should,yes,no,
+Natural Doubler (dobles desde una toma),dobles,should,yes,no,se conecta con Choir Studio del clon de Controlla
+Edición multipista de afinación,afinación,should,yes,no,
+Grupos de proceso,flujo,should,yes,no,
+Atajos de teclado personalizables,flujo,could,yes,no,
+SmartAttack (preservar ataques de consonantes),afinación,could,yes,no,
+Medidor de nivel,afinación,could,yes,no,
+Versión plugin VST/AU propia,plataforma,could,yes,no,proyecto aparte (JUCE)
+ARA2 en el DAW,plataforma,skip,yes,skip,requiere licencia y SDK; el clon empieza en web
+iLok y licencias,plataforma,skip,yes,skip,innecesario para uso propio
+SynchroLink,plataforma,skip,yes,skip,protocolo propio
+Paquete LANDR (mastering samples distribución),negocio,skip,yes,skip,otro producto

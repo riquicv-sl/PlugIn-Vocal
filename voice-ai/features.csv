@@ -1,0 +1,20 @@
+feature,area,priority,original,clone,notes
+Cambio de voz por IA en tiempo real,en vivo,must,yes,no,nuevo módulo EN VIVO del plugin
+Usar mis voces clonadas en vivo,en vivo,must,yes,no,reutiliza modelos de CLONAR
+Clon rápido desde muestra corta,voces,must,yes,no,ya está en CLONAR
+Limpieza de ruido dentro del flujo en vivo,en vivo,must,yes,no,
+Ajuste de buffer latencia y calidad,en vivo,must,yes,no,
+Modo en vivo en Mac,en vivo,should,no,no,hueco del original
+Informe de latencia al DAW para compensarla,en vivo,should,no,no,ventaja de ser plugin
+Conversión de archivos grabados,archivo,should,yes,no,ya está en CLONAR
+Cambio de voz al instante sin cortar el audio,en vivo,should,yes,no,
+Preservar afinación y vibrato al cantar en vivo,en vivo,should,no,no,hueco del original
+Micrófono virtual para usar fuera del DAW,sistema,could,yes,no,desde la versión standalone; en Mac requiere driver de audio
+Herramientas online (eco reverb BPM conversor),herramientas,could,yes,no,ya cubiertas en otros mapas
+Atajos para cambiar de voz,en vivo,could,yes,no,
+Escena en vivo con varias voces programadas por canción,en vivo,could,no,no,pensado para shows
+Voice Universe,voces,skip,yes,skip,voces de terceros
+Voces de famosos y personajes,voces,skip,yes,skip,derechos de imagen y voz
+Agentes de voz telefónicos,agentes,skip,yes,skip,otro producto
+Soundboard para juegos,extras,skip,yes,skip,fuera del propósito
+Modelos y marca de Voice.ai,motor,skip,yes,skip,

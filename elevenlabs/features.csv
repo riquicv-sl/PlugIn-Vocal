@@ -1,0 +1,29 @@
+feature,area,priority,original,clone,notes
+Texto a voz con selección de voz e idioma,tts,must,yes,no,
+Etiquetas de emoción en el texto,tts,must,yes,no,
+Cambiador de voz sobre grabación,sts,must,yes,no,reutiliza el motor de swap del clon de Controlla
+Aislador de voz (quitar ruido y fondo),limpieza,must,yes,no,
+Clonación instantánea,voces,must,yes,no,con registro de consentimiento
+Mis voces: listar renombrar borrar,voces,must,yes,no,
+Transcripción con marcas de tiempo por palabra,stt,must,yes,no,
+Historial y descargas,resultados,must,yes,no,
+Clonación profesional con verificación de identidad,voces,should,yes,no,
+Diseño de voz desde descripción,voces,should,yes,no,
+Ajustes de estabilidad similitud estilo velocidad,tts,should,yes,no,
+Efectos de sonido desde texto,sfx,should,yes,no,
+Diarización (separar hablantes),stt,should,yes,no,
+Exportar SRT y JSON con tiempos,stt,should,yes,no,
+Música desde prompt con plan por secciones,música,should,yes,no,modelo abierto de menor calidad
+Studio: proyectos largos con timeline multipista,studio,should,yes,no,
+Doblaje a otros idiomas,doblaje,could,yes,no,
+Fine-tuning de una voz en varios modelos,voces,could,yes,no,
+Librería de SFX buscable,sfx,could,partial,no,con sonidos propios o de licencia libre
+API con claves,api,could,yes,no,
+Créditos y planes,facturación,could,yes,no,innecesario para uso propio
+Transcripción en tiempo real,stt,could,yes,no,
+ElevenAgents (agentes de voz y chat),agentes,skip,yes,skip,otro producto
+Imagen y video,video,skip,yes,skip,usa modelos de terceros
+Ads Engine,marketing,skip,yes,skip,otro producto
+Iconic Marketplace y voces de famosos,voces,skip,yes,skip,derechos de imagen y voz
+Librería comunitaria de 17 500 voces,voces,skip,yes,skip,contenido y red de creadores de ElevenLabs
+Modelos propios v4 Scribe Music v2,motor,skip,yes,skip,se reemplazan por modelos abiertos

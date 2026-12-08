@@ -1,0 +1,20 @@
+feature,area,priority,original,clone,notes
+Tonalidad detectada compartida por todos los módulos,global,must,yes,no,Key Detector
+Limpieza neural en tiempo real automatizable,limpieza,must,yes,no,Clarity Vx
+Quitar reverb de sala en tiempo real,limpieza,must,yes,no,Clarity DeReverb
+Control de respiraciones con relleno de tono de sala,limpieza,must,yes,no,DeBreath
+Alinear tiempo y afinación de capas a la principal,sincronizar,must,yes,no,Sync Vx; ya en SINCRONIZAR
+Armonías de hasta 8 voces con pitch formante paneo y retardo por voz,coros,must,yes,no,Harmony
+Afinación en vivo para escenario,afinar,should,yes,no,Tune Real-Time
+Pitch y formante con latencia cero,afinar,should,yes,no,Vocal Bender
+Editor de afinación con piano roll,afinar,should,yes,no,ya en AFINAR
+Nivelación automática,mezcla,should,yes,no,Vocal Rider
+Supresión de resonancias,mezcla,should,yes,no,Silk Vocal
+De-esser por resíntesis,mezcla,should,yes,no,Sibilance
+Modo standalone para usar sin DAW,plataforma,should,yes,no,
+Vocoder y talkbox controlados por la voz,creativo,could,yes,no,OVox
+Morphing de voz,creativo,could,yes,no,
+Automatización completa de parámetros,plataforma,could,yes,no,
+Emulaciones de hardware con licencia de marcas,mezcla,skip,yes,skip,licencias ajenas
+Presets de ingenieros famosos (StudioVerse),contenido,skip,yes,skip,
+Waves Neural Networks y marca,motor,skip,yes,skip,

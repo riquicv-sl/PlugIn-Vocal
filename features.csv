@@ -1,0 +1,36 @@
+feature,area,priority,original,clone,notes
+Cuenta propia con login,cuenta,must,yes,no,uso personal: puede ser un solo usuario
+Subir audio WAV/MP3 o grabar desde el micrófono,entrada,must,yes,no,
+Clon instantáneo de voz desde ~15 s,voces,must,yes,no,solo voces con consentimiento
+Swap de voz sobre voz a capella,swap,must,yes,no,núcleo del producto
+Swap de voz sobre canción completa (separa y vuelve a mezclar),swap,must,yes,no,depende del separador de stems
+Transposición de tono en el swap,swap,must,yes,no,
+Separador de stems (voz principal y coros y batería y resto),stems,must,yes,no,
+Voz a instrumento (saxo cuerdas piano synth),instrumento,must,yes,no,
+Song to MIDI,utilidades,must,yes,no,gratis en el original
+Detector de tonalidad y BPM,utilidades,must,yes,no,gratis en el original
+Reproductor con comparación A/B original y resultado,resultados,must,yes,no,
+Descarga WAV 24 bit 48 kHz sin compresión,resultados,must,yes,no,
+Historial de trabajos y archivos,resultados,must,yes,no,
+Clon de estudio entrenado con ~10 min de voz,voces,should,yes,no,cola de entrenamiento en GPU
+Blend de dos voces con slider de proporción,voces,should,yes,no,
+Ajuste de acento en el swap,swap,should,yes,no,
+Choir Studio SATB hasta 32 voces,coros,should,yes,no,BETA en el original; la parte más cara en cómputo
+Choir Sampler (coros cortos),coros,should,yes,no,
+Transcriptor de letras,utilidades,should,yes,no,
+Estado de trabajos en cola con aviso al terminar,resultados,should,yes,no,
+Estimación de costo antes de procesar,resultados,should,yes,no,en el clon puede ser tiempo estimado en vez de créditos
+Compartir un modelo de voz con colaboradores,voces,should,yes,no,útil para Wave Riders
+Librería de voces propias de la banda y estudiantes,voces,should,partial,no,reemplaza la librería licenciada; con consentimiento firmado
+Mis voces: renombrar y borrar,voces,should,yes,no,
+Swap Lyrics (cambiar letra conservando melodía),letras,could,yes,no,BETA en el original; requiere síntesis de canto
+Cantar en otro idioma (30+),letras,could,yes,no,
+Generador de canciones desde texto,generación,could,yes,no,fuera del núcleo; el original recibe quejas aquí
+Créditos medidos por segundo,facturación,could,yes,no,innecesario para uso propio
+Planes y pago,facturación,could,yes,no,innecesario para uso propio
+API para terceros,api,could,yes,no,
+Librería de 661 voces licenciadas,voces,skip,yes,skip,contenido licenciado por Controlla
+Voces de artistas reales o famosos,voces,skip,yes,skip,derecho de imagen y voz ajena
+Catálogo de canciones exclusivas multicapa,contenido,skip,yes,skip,contenido licenciado
+Modelos y datos de entrenamiento de Controlla,motor,skip,yes,skip,se reemplazan por modelos abiertos
+Acuerdos con sellos y marca,negocio,skip,yes,skip,
