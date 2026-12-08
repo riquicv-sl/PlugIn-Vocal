@@ -1,0 +1,59 @@
+PLUGIN VOCAL TODO EN UNO: PAQUETE DEL PROYECTO
+Alex Guerrero, Coordinador de la Carrera de Producción Musical, IAVQ
+Fecha del paquete: 6 de diciembre de 2026
+
+QUÉ ES
+Un plugin vocal propio (Mac y Windows, VST3 primero, luego AU y AAX) que reúne
+afinar, sincronizar, limpiar, clonar con estilo, coros, mezcla con carácter
+analógico, voz en vivo y voz por descripción. Uso principal: Alex canta la guía
+bien afinada y a tiempo, y el resultado sale con la voz del cliente, ya sea su
+toma real corregida (Ruta A, sin IA) o su timbre y estilo sobre la guía (Ruta B).
+
+Se construye en dos etapas:
+1. Motor de estudio: programa independiente (Python + FastAPI, interfaz en el
+   navegador en http://127.0.0.1:8765). Ya existe una primera versión en la
+   Mac de Alex (carpeta ~/Downloads/plugin-vocal), hecha con Claude Code.
+2. Plugin VST3 (C++ con JUCE) encima de ese mismo motor.
+
+QUÉ HAY EN ESTE PAQUETE (plugin-vocal-paquete.zip)
+- INICIO-CLAUDE-CODE.md   Cómo arrancar con Claude Code y el primer pedido.
+- architecture.md         Arquitectura completa, stack, API local y reglas.
+- schema.sql              Base de datos con reglas de permisos y licencias.
+- plan-rapido.md          Ruta corta: motor de estudio primero.
+- auditoria.md            Errores ya corregidos y pendientes.
+- design/                 Diseño de interfaz, cola de trabajo (tareas 1b a 7).
+- modulos/*.md            Especificación de cada módulo.
+- modulos/*.py, *.mjs     Código de referencia con pruebas: es la "verdad"
+                          numérica que el motor y el plugin deben igualar.
+- investigacion/          Emulaciones analógicas, lecciones de VoiceStudio,
+                          IchiPitchy y Audimee.
+- carpetas por empresa    Estudio de referentes (Controlla, ElevenLabs,
+                          Synchro Arts, Adobe Podcast, LANDR, Voice.ai,
+                          iZotope, Waves).
+
+LO QUE NO ESTÁ EN ESTE PAQUETE
+El código del motor de estudio que ya corre en la Mac de Alex. Hay que subirlo
+a un repositorio privado de GitHub (ver la guía del proyecto).
+
+CÓMO COMPROBAR QUE TODO FUNCIONA
+Requisitos: Python 3.10 o superior con numpy, y Node 18 o superior.
+1. Descomprime el paquete.
+2. En Terminal, entra a la carpeta y ejecuta:
+      python3 modulos/correr_pruebas.py
+3. Debe mostrar OK en los 11 archivos (109 pruebas en total) y terminar sin
+   errores. Si falta numpy:  pip3 install numpy
+
+CÓMO SEGUIR DESARROLLANDO
+1. Abre la carpeta en Claude Code (en Terminal:  claude ).
+2. Pídele: "Lee INICIO-CLAUDE-CODE.md y design/cola-de-trabajo.md, corre
+   modulos/correr_pruebas.py y dime cuál es la siguiente tarea abierta."
+3. Una tarea por vez. Ninguna tarea avanza sin todas las pruebas en verde.
+
+REGLAS QUE NO SE NEGOCIAN
+- Ninguna voz se clona sin permiso firmado y verificado de su dueño.
+- En trabajos con clientes solo se usan modelos con licencia comercial
+  verificada. Prohibidos: pedalboard (GPL), Rubber Band (GPL), código AGPL,
+  pesos no comerciales (por ejemplo Vevo).
+- Las grabaciones, modelos de voz y la base de clientes nunca se suben a
+  GitHub ni se comparten entre colaboradores.
+- Sin nombres de marcas (Neve, SSL, API, VocAlign, etc.) en la interfaz.
